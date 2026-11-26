@@ -40,9 +40,9 @@ models:
           own range). Deliberately unit-agnostic — always pair it with salary_period and
           salary_currency filters; averaging across periods or currencies is mixing units.
       - name: salary_period
-        description: Pay period parsed from the salary text: year, hour, month, day, or week.
+        description: "Pay period parsed from the salary text: year, hour, month, day, or week."
       - name: salary_currency
-         description: >
+        description: >
           Currency of the salary columns. Leading marker when present ('PKR', 'CA$', '₱');
           a salaried row with no marker is stamped 'USD' — an explicit, documented assumption
           (the scraper's locations are US-dominant) rather than a null you must remember the
