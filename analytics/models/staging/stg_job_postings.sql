@@ -51,4 +51,4 @@ cleaned AS(
         {% endfor %}
     FROM parsed
 )
-SELECT * FROM cleaned;
+SELECT * FROM cleaned
