@@ -10,6 +10,9 @@ models:
     columns:
       - name: job_id
         description: Posting id from the scraper; the grain and the merge key.
+        data_tests:
+          - not_null
+          - unique
       - name: job_title
         description: Title as posted.
       - name: search_term
@@ -63,6 +66,9 @@ models:
     columns:
       - name: company_name
         description: Natural key; trimmed upstream in staging.
+        data_tests:
+          - not_null
+          - unique
       - name: total_job_postings
         description: Jobs posted by the company (fct is one row per job, so count(*) counts jobs).
       - name: avg_salary_year
@@ -76,6 +82,9 @@ models:
     columns:
       - name: skill_id
         description: Skill key from the seed.
+        data_tests:
+          - not_null
+          - unique
       - name: display_name
         description: Human-readable skill name.
       - name: category

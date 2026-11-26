@@ -9,6 +9,7 @@ WITH source AS(
     SELECT *
     FROM {{ source('jobs', 'raw_job_postings') }}
     WHERE error IS NOT TRUE
+    AND job_id IS NOT NULL
 ),
 parsed AS(
     SELECT *, FROM_JSON(job_extensions_raw,'array<string>') AS job_extensions
